@@ -1,105 +1,139 @@
-🧠 Machine Learning Lab with PyTorch
+# 🧠 Machine Learning Lab with PyTorch
 
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-🚀 Overview
+---
+
+## 🚀 Overview
+
 This repository contains a complete hands-on exploration of machine learning fundamentals using PyTorch, starting from tensors and ending with CNN-based image classification and architecture experiments.
 
-📊 Learning Journey
+---
+
+## 📊 Learning Journey
+
 Tensors → Neural Networks → Training → CNN → Visualization → Mini Projects
 
-📂 Project Structure
+---
+
+## 📂 Project Structure
+
+```bash
+
 ML-LAB/
 │
-├── example1_tensors.py          # Tensor operations
-├── example2_model.py            # Neural network basics
-├── example3_training.py         # Training loop & loss
-├── example4_cnn.py              # CNN for MNIST
-├── example5_filters.py          # CNN filter visualization
+├── example1_tensors.py
+├── example2_model.py
+├── example3_training.py
+├── example4_cnn.py
+├── example5_filters.py
 │
-├── project_regression.py        # Regression model
+├── project_regression.py
 ├── project_image_classification.py
 ├── project_architecture_experiment.py
 │
 ├── requirements.txt
 └── README.md
+```
 
-🧪 Exercises
-🔹 Tensor Operations
-Created and manipulated tensors
-Matrix multiplication & transpose
-Foundation of neural networks
 
-🔹 Neural Network Fundamentals
-Built models using nn.Linear
-Understood weights, bias, and neurons
-Implemented forward propagation
 
-🔹 Training Process
-Implemented:
-Loss (MSELoss)
-Optimizer (Adam)
-Built full training loop
-Visualized learning with loss graphs
+---
 
-🔹 Convolutional Neural Networks (CNN)
-Built CNN for handwritten digit classification
-Used:
-Convolution layers
-Pooling layers
-Fully connected layers
+## 🧪 Exercises
 
-🔹 Filter Visualization
-Extracted learned convolution filters
-Visualized them using Matplotlib
+### 🔹 Tensor Operations
+- Created and manipulated tensors
+- Performed transpose, element-wise multiplication, and matrix multiplication
+- Learned the mathematical foundation of neural networks
 
-🔹 Spiking Neural Networks (Conceptual)
-Compared classical NN vs SNN
-Understood biologically-inspired computation
+---
 
-🧩 Mini Projects
-📈 Regression Model
-Learned numerical relationships
-Built fully connected neural network
+### 🔹 Neural Network Fundamentals
+- Built models using `nn.Linear`
+- Understood weights, bias, and neurons
+- Implemented forward propagation
 
-🖼️ Image Classification
-MNIST dataset
-CNN-based digit recognition
+---
 
-🧪 Architecture Experimentation
-Compared:
-Simple CNN
-Deeper CNN
-Observed impact of network depth on accuracy
+### 🔹 Training Process
+- Used MSELoss and Adam optimizer
+- Implemented full training loop
+- Visualized learning with loss graphs
 
-🖼️ Sample Output (Filters Visualization)
-Example: 3×3 convolution filter learned by CNN
-You can generate visual outputs by running:
-python example5_filters.py
+---
 
-⚙️ Tech Stack
-Python
-PyTorch
-Torchvision
-NumPy
-Matplotlib
+### 🔹 Convolutional Neural Networks (CNN)
+- Built CNN for handwritten digit classification (MNIST)
+- Used convolution layers, pooling layers, and fully connected layers
 
-▶️ How to Run
-1. Install dependencies
+---
+
+### 🔹 Filter Visualization
+- Extracted convolutional filters from trained CNN
+- Visualized filters using Matplotlib
+
+---
+
+### 🔹 Spiking Neural Networks (Conceptual)
+- Compared classical neural networks and spiking neural networks
+- Learned about biologically inspired computation
+
+---
+
+## 🧩 Mini Projects
+
+### 📈 Regression Model
+- Created synthetic dataset
+- Built neural network for regression tasks
+
+---
+
+### 🖼️ Image Classification
+- Used MNIST dataset
+- Implemented CNN for digit recognition
+- Evaluated model using accuracy
+
+---
+
+### 🧪 Architecture Experimentation
+- Compared two CNN architectures:
+  - Simple CNN
+  - Deeper CNN
+- Observed effect of model complexity on performance
+
+---
+
+## ⚙️ Installation
+
+```bash
 pip install -r requirements.txt
-2. Run any experiment
+```
+
+▶️ Run Example
+```bash
+python example4_cnn.py
+```
+
 python example4_cnn.py
 
-🧠 Key Concepts Learned
-Neural networks = matrix operations
-nn.Linear = neurons (weights + bias)
-Training = forward → loss → backward → update
-CNN = feature extraction from images
-Architecture design affects performance
 
-📌 Summary
-This project demonstrates a full pipeline:
-From raw data → model design → training → evaluation → visualization
+## 🧠 Key Concepts Learned
 
-⭐ Notes
+- Neural networks are based on matrix operations
+- nn.Linear represents neurons (weights + bias)
+- Training process: forward → loss → backward → update
+- CNNs extract features from images
+- Model architecture affects performance
+
+## 📌 Summary
+
+This project demonstrates a complete machine learning workflow:
+
+data → model → training → evaluation → visualization
+
+## ⭐ Notes
+
 This repository was created as part of a machine learning lab to understand deep learning concepts step by step using PyTorch.
-
